@@ -86,12 +86,7 @@ On the **Available Data** tab there's a single **Log displayed items to CSV** ti
 
 ## The Hardware
 
-The dongle is an ESP32-S3 plus a simple K-Line interface (an L9637D transceiver and a little protection circuitry). It connects to the Td5 diagnostic line - OBD pin 7, or pin B18 on the ECU. Everything needed to build one is in the [`Hardware`](Hardware) folder:
-
-- **PCB** - send [`Td5_OBD2_Gerber.zip`](Hardware/Td5_OBD2_Gerber.zip) to any board house to have the board made.
-- **Assembly** - [`Td5_OBD2_BOM.csv`](Hardware/Td5_OBD2_BOM.csv) (bill of materials) and [`Td5_OBD2_PickAndPlace.xlsx`](Hardware/Td5_OBD2_PickAndPlace.xlsx).
-- **Design source** - the full [schematic (PDF)](Hardware/Td5_OBD2_Schematic.pdf) and the editable [Altium project](Hardware/Td5_OBD2_Altium.zip).
-- **Enclosure** - two 3D-printable case halves: [left](Hardware/Dongle%203D%20Print%20Shell%20Left.STEP) and [right](Hardware/Dongle%203D%20Print%20Shell%20Right.STEP) (STEP).
+The dongle is an ESP32-S3 plus a simple K-Line interface (an L9637D transceiver and a little protection circuitry). It connects to the Td5 diagnostic line - OBD pin 7, or pin B18 on the ECU. Everything needed to build one is in the [`Hardware V3`](Hardware V3) folder:
 
 ## Building From Source
 
