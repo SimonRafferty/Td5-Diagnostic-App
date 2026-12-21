@@ -31,7 +31,7 @@ That's it - the app loads straight from the dongle and connects itself. No app t
 
 ### iPhone and iPad
 
-The WiFi web page above is the **only** way to connect on an iPhone or iPad - Safari can't use Bluetooth. Just join **`OBDII`** and open **http://11.1.1.1**; Safari handles it perfectly.
+The WiFi web page above is the **only** way to connect on an iPhone or iPad - just join **`OBDII`** and open **http://11.1.1.1**; Safari handles it perfectly.
 
 ### Android - WiFi or the app
 
