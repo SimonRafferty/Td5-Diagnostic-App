@@ -81,12 +81,12 @@ On the **Available Data** tab there's a single **Log displayed items to CSV** ti
 |--------|----------|
 | `Firmware/` | The ESP32-S3 dongle firmware (Arduino). It turns the K-Line interface into an ELM327 that apps can talk to over **Bluetooth**, and also hosts the web app over **WiFi** (open `OBDII` network, http://11.1.1.1). |
 | `App/` | The Android app project (built with Capacitor) used to produce the APK. |
-| `Hardware/` | The complete dongle design: PCB gerbers, schematic, BOM, pick-and-place, Altium source, and 3D-printable case halves. |
+| `Hardware V3/` | The complete dongle design: PCB gerbers, BOM, pick-and-place, and 3D-printable case halves. |
 | [`Td5-Diagnostics-debug.apk`](Td5-Diagnostics-debug.apk) | The ready-to-install Android app. |
 
 ## The Hardware
 
-The dongle is an ESP32-S3 plus a simple K-Line interface (an L9637D transceiver and a little protection circuitry). It connects to the Td5 diagnostic line - OBD pin 7, or pin B18 on the ECU. Everything needed to build one is in the [`Hardware V3`](Hardware V3) folder:
+The dongle is an ESP32-S3 plus a simple K-Line interface (an L9637D transceiver and a little protection circuitry). It connects to the Td5 diagnostic line - OBD pin 7, or pin B18 on the ECU. Everything needed to build one is in the Hardware V3 folder:
 
 ## Building From Source
 
