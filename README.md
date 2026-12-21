@@ -8,7 +8,7 @@ NanoCom from BlackBox Solutions is the go-to for most people, but it's pricey. I
 
 Along with the matching hardware (a K-Line interface + ESP32-S3), it plugs into the Td5 diagnostic socket and emulates an ELM327 scanner. Unlike generic OBD2 apps, the app here also shows the information unique to the Td5, and reads and clears DTCs - completely free and open source.
 
-**From January 2027, Td5-Now Dongles will be available to buy here: [PSI Design Limited](https://psi-design.co.uk/product/td5-now-diagnostic-dongle/))**
+**From January 2027, Td5-Now Dongles will be available to buy here: [PSI Design Limited](https://psi-design.co.uk/product/td5-now-diagnostic-dongle/)**
 
 ## Updating your dongle
 
